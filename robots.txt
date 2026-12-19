@@ -1,0 +1,7 @@
+# Concept preview: not for indexing.
+# At launch on the final domain, replace with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://<final-domain>/sitemap.xml
+User-agent: *
+Disallow: /
