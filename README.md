@@ -13,5 +13,5 @@ A bilingual (English / Arabic) website and booking concept for Dr. Mohamed Abo E
 
 ## Rights
 
-Concept, design & development © 2026 OD-hub225. **All rights reserved.** See [LICENSE](LICENSE).
+Concept, design & development © 2026 Click Digital Agency. **All rights reserved.** See [LICENSE](LICENSE).
 The doctor's name, photos and branding belong to him and appear for preview purposes only.
